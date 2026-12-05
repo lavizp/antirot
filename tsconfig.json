@@ -1,0 +1,3 @@
+{
+  "extends": "@antirot/config/tsconfig.base.json"
+}
